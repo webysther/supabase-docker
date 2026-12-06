@@ -3,6 +3,14 @@
 This repository makes it easy to run [Supabase with Docker](https://github.com/supabase/supabase/tree/master/docker#self-hosted-supabase-with-docker) by removing external dependencies and simplifying the configuration process, 
 without requiring shell access or additional setup steps. The project follows the same spirit of streamlined deployment popularized by [LinuxServer](https://www.linuxserver.io/our-images).
 
+### Update Q3 2026
+
+Now supabase added support for small deploy using sqlite compatible layer, making this repository not necessary anymore.
+
+<img width="1983" height="793" alt="image" src="https://github.com/user-attachments/assets/257ebb5d-d6d6-417d-938a-2beaecbce9f5" />
+
+[supabase lite](https://www.npmjs.com/package/@supabase/lite)
+
 ## Contribution
 
 - Give a star
@@ -41,14 +49,6 @@ If you don’t need the full feature set, consider using:
 - [PocketBase](https://pocketbase.io/) ([pocketback-docker](https://github.com/muchobien/pocketbase-docker))
 - [tinbase](https://github.com/tinbase/tinbase)
 - [fluxbase](https://github.com/nimbleflux/fluxbase)
-
-### Update Q3 2026
-
-Now supabase added support for small deploy using sqlite compatible layer.
-
-<img width="1983" height="793" alt="image" src="https://github.com/user-attachments/assets/257ebb5d-d6d6-417d-938a-2beaecbce9f5" />
-
-[supabase lite](https://www.npmjs.com/package/@supabase/lite)
 
 ## Setup
 
